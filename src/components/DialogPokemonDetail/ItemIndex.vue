@@ -137,6 +137,14 @@ gameMapNew.forEach(gitem => {
                     ).spo
                   }}
                 </p>
+                <p>
+                  SPO_N:
+                  {{
+                    getTargetPokemonsSleeps(
+                      `${extractPrefix(curDialogPokeId)}-id-${fKey}`
+                    ).spo_n
+                  }}
+                </p>
                 <p
                   style="color: #d1813a"
                   v-if="

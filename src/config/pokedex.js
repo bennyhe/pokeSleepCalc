@@ -81,7 +81,8 @@ const evoLine = [
   [957, 958, 959],
   [590, 591],
   [200, 429],
-  [546, 547]
+  [546, 547],
+  [7045, 7046]
 ]
 const pokedex = {
   1: {
@@ -800,6 +801,23 @@ const pokedex = {
       }
     }
   },
+  7045: {
+    id: 7045,
+    // name: '卡蒂狗（洗翠的樣子）',
+    friendship: 5,
+    sleepType: 2,
+    // skillType:
+    // pokeType:
+    berryType: 14,
+    maxcarry: 9
+    // helpSpeed:
+    // foodPer:
+    // skillPer:
+    // food: {
+    //   type: [],
+    //   count: {}
+    // }
+  },
   59: {
     id: 59,
     // name: '風速狗',
@@ -812,6 +830,19 @@ const pokedex = {
     helpSpeed: 2500,
     foodPer: 13.6,
     skillPer: 4.9
+  },
+  7046: {
+    id: 7046,
+    // name: '風速狗（洗翠的樣子）',
+    friendship: 20,
+    sleepType: 2,
+    // skillType:
+    // pokeType:
+    berryType: 14,
+    maxcarry: 22
+    // helpSpeed:
+    // foodPer:
+    // skillPer:
   },
   69: {
     id: 69,
@@ -5125,6 +5156,9 @@ const updatePoke = [{
 }, {
   time: '2026/11/01',
   pokemons: [546, 547]
+}, {
+  time: '2026/12/01',
+  pokemons: [7045, 7046]
 }]
 // console.log(pokedex)
 export {

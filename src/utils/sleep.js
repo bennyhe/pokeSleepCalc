@@ -17,7 +17,8 @@ export function getTargetPokemonsSleeps(pokeSleepId, mapId) {
       ...SLEEP_STYLE[pokeSleepId],
       sleepType: pokedex[SLEEP_STYLE[pokeSleepId].pokeId].sleepType,
       spo: getSPOById(pokeSleepId, mapId),
-      spoId: SPO_DATA[pokeSleepId].id
+      spoId: SPO_DATA[pokeSleepId].id,
+      spo_n: SPO_DATA[pokeSleepId].spo_n
     }
   }
   return {}

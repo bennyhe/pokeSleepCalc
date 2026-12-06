@@ -955,7 +955,15 @@ export const SLEEP_STYLE = {
   '547-id-1': { pokeId: 547, id: '547-id-1', star: 1, exp: 1115, shards: 2202, candys: 8, sleepNameId: 57 },
   '547-id-2': { pokeId: 547, id: '547-id-2', star: 2, exp: 3518, shards: 6947, candys: 10, sleepNameId: 352 },
   '547-id-3': { pokeId: 547, id: '547-id-3', star: 3, exp: 9665, shards: 19087, candys: 13, sleepNameId: 402 },
-  '547-id-4': { pokeId: 547, id: '547-id-4', star: 4, exp: 12960, shards: 25593, candys: 14, sleepNameId: 4 }
+  '547-id-4': { pokeId: 547, id: '547-id-4', star: 4, exp: 12960, shards: 25593, candys: 14, sleepNameId: 4 },
+  '7045-id-1': { pokeId: 7045, id: '7045-id-1', star: 1, exp: 98, shards: 140, candys: 4, sleepNameId: 63 },
+  '7045-id-2': { pokeId: 7045, id: '7045-id-2', star: 2, exp: 552, shards: 789, candys: 6, sleepNameId: 64 },
+  '7045-id-3': { pokeId: 7045, id: '7045-id-3', star: 3, exp: 2785, shards: 3976, candys: 9, sleepNameId: 65 },
+  '7045-id-4': { pokeId: 7045, id: '7045-id-4', star: 4, exp: 4032, shards: 5757, candys: 10, sleepNameId: 4 },
+  '7046-id-1': { pokeId: 7046, id: '7046-id-1', star: 1, exp: 1304, shards: 1863, candys: 8, sleepNameId: 125 },
+  '7046-id-2': { pokeId: 7046, id: '7046-id-2', star: 2, exp: 4116, shards: 5877, candys: 10, sleepNameId: 64 },
+  '7046-id-3': { pokeId: 7046, id: '7046-id-3', star: 3, exp: 11309, shards: 16144, candys: 13, sleepNameId: 65 },
+  '7046-id-4': { pokeId: 7046, id: '7046-id-4', star: 4, exp: 15163, shards: 21646, candys: 14, sleepNameId: 4 }
 }
 
 // Object.keys(SLEEP_STYLE).forEach(key => {

@@ -64,11 +64,11 @@ export const SLEEP_CALC_UP = [
 ]
 export const SLEEP_CALC_CONFIG = (() => {
   const config = {
-    onOffBan: false,
-    showBan: false,
-    banPokes: [], // ban 宝可梦id
-    showBanArea: [], // 展示区域
-    endTime: '2026/11/15 21:59'
+    onOffBan: true,
+    showBan: true,
+    banPokes: [7045, 7046], // ban 宝可梦id
+    showBanArea: [0, 2, 3, 7, 8], // 展示区域
+    endTime: '2026/12/06 21:59'
   }
   // 过了 endTime 自动停用 ban：不再计算 ban 且不展示 ban 开关，活动过期后无需改配置
   if (config.endTime && Date.now() >= new Date(config.endTime).getTime()) {
@@ -78,8 +78,8 @@ export const SLEEP_CALC_CONFIG = (() => {
   return config
 })()
 export const LAB_CONFIG = {
-  upIdsSmallIds: [],
-  upIdsMidIds: [],
+  upIdsSmallIds: [27, 52, 54, 58, 79, 81, 133, 174, 175, 179, 198, 200, 213, 214, 252, 280, 302, 311, 312, 316, 360, 387, 390, 425, 438, 447, 557, 627, 701, 702, 714, 777, 778, 848, 921],
+  upIdsMidIds: [7045, 7046],
   upIdsLargeIds: [],
   noLastList: []
 }
@@ -145,15 +145,16 @@ export const ACT_LIST = [
   //   midUp: [35, 36, 173],
   //   times: 1.5
   // }
-  // {
-  //   name: '來什麼都吃光光！大餐週vol.1',
-  //   namejp: 'なんでもペロリ！ごちそうウィーク vol.1',
-  //   startTime: '2026/11/15 22:00:00',
-  //   endTime: '2026/11/23 03:59:59',
-  //   midUp: [546, 547],
-  //   actRandomNum: 0.3,  // 默认0.3 [0.3, 0.4]
-  //   notArea: [],
-  //   isActRandom: true
-  // },
+  {
+    name: '強化發動！技能週vol.4',
+    namejp: '連発！スキルウィーク vol.4',
+    startTime: '2026/12/06 22:00:00',
+    endTime: '2026/12/14 03:59:59',
+    midUp: [7045, 7046],
+    smallUp: [27, 52, 54, 58, 79, 81, 133, 174, 175, 179, 198, 200, 213, 214, 252, 280, 302, 311, 312, 316, 360, 387, 390, 425, 438, 447, 557, 627, 701, 702, 714, 777, 778, 848, 921],
+    actRandomNum: 0.3,  // 默认0.3 [0.3, 0.4]
+    notArea: [],
+    isActRandom: true
+  }
   // ...fnGetMoonDays('2026/11/23 04:00', 3)
 ]
