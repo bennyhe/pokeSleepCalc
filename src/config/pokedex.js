@@ -806,17 +806,27 @@ const pokedex = {
     // name: '卡蒂狗（洗翠的樣子）',
     friendship: 5,
     sleepType: 2,
-    // skillType:
-    // pokeType:
+    skillType: 39,
+    pokeType: 3,
     berryType: 14,
-    maxcarry: 9
-    // helpSpeed:
-    // foodPer:
-    // skillPer:
-    // food: {
-    //   type: [],
-    //   count: {}
-    // }
+    maxcarry: 9,
+    helpSpeed: 4400,
+    foodPer: 14.1,
+    skillPer: 4.9,
+    food: {
+      type: [6, 2, 11],
+      count: {
+        6: {
+          num: [1, 2, 4]
+        },
+        2: {
+          num: [0, 2, 3]
+        },
+        11: {
+          num: [0, 0, 4]
+        }
+      }
+    }
   },
   59: {
     id: 59,
@@ -836,13 +846,13 @@ const pokedex = {
     // name: '風速狗（洗翠的樣子）',
     friendship: 20,
     sleepType: 2,
-    // skillType:
-    // pokeType:
+    skillType: 39,
+    pokeType: 3,
     berryType: 14,
-    maxcarry: 22
-    // helpSpeed:
-    // foodPer:
-    // skillPer:
+    maxcarry: 22,
+    helpSpeed: 2600,
+    foodPer: 17.5,
+    skillPer: 5.1
   },
   69: {
     id: 69,
