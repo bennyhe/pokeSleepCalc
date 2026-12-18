@@ -82,7 +82,8 @@ const evoLine = [
   [590, 591],
   [200, 429],
   [546, 547],
-  [7045, 7046]
+  [7045, 7046],
+  [872, 873]
 ]
 const pokedex = {
   1: {
@@ -3686,6 +3687,23 @@ const pokedex = {
       }
     }
   },
+  9009: {
+    id: 9009,
+    // name: '利歐路（佳節）',
+    friendship: 5,
+    sleepType: 2,
+    // skillType:
+    // pokeType:
+    berryType: 18,
+    maxcarry: 18
+    // helpSpeed:
+    // foodPer:
+    // skillPer:
+    // food: {
+    //   type: [],
+    //   count: {}
+    // }
+  },
   448: {
     id: 448,
     // name: '路卡利歐',
@@ -4712,6 +4730,36 @@ const pokedex = {
     foodPer: 23.9,
     skillPer: 6.4
   },
+  872: {
+    id: 872,
+    // name: '雪吞蟲',
+    friendship: 5,
+    sleepType: 1,
+    // skillType:
+    // pokeType:
+    berryType: 7,
+    maxcarry: 8
+    // helpSpeed:
+    // foodPer:
+    // skillPer:
+    // food: {
+    //   type: [],
+    //   count: {}
+    // }
+  },
+  873: {
+    id: 873,
+    // name: '雪絨蛾',
+    friendship: 20,
+    sleepType: 1,
+    // skillType:
+    // pokeType:
+    berryType: 7,
+    maxcarry: 21
+    // helpSpeed:
+    // foodPer:
+    // skillPer:
+  },
   906: {
     id: 906,
     // name: '新葉喵',
@@ -5168,7 +5216,7 @@ const updatePoke = [{
   pokemons: [546, 547]
 }, {
   time: '2026/12/01',
-  pokemons: [7045, 7046]
+  pokemons: [7045, 7046, 872, 873, 9009]
 }]
 // console.log(pokedex)
 export {

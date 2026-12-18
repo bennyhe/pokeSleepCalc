@@ -10,7 +10,9 @@ export const SLEEP_CALC_POKEMONS = {
     150,
     590, 591,
     200, 429,
-    546, 547
+    546, 547,
+    7045, 7046,
+    872, 873, 9009
   ], // 不进保底
   probabilityLastList: [] //概率进保底
 }
@@ -52,6 +54,14 @@ export const IN_LAST_TIME_POKEMONS = [
   {
     ids: [546, 547],
     starttime: '2026/11/16 04:00'
+  },
+  {
+    ids: [7045, 7046],
+    starttime: '2026/12/07 04:00'
+  },
+  {
+    ids: [872, 873, 9009],
+    starttime: '2026/12/21 04:00'
   }
 ]
 // export const SLEEP_TIMELIMIT_POKEMONS = {
@@ -66,9 +76,9 @@ export const SLEEP_CALC_CONFIG = (() => {
   const config = {
     onOffBan: true,
     showBan: true,
-    banPokes: [7045, 7046], // ban 宝可梦id
-    showBanArea: [0, 2, 3, 7, 8], // 展示区域
-    endTime: '2026/12/06 21:59'
+    banPokes: [872, 873, 9009], // ban 宝可梦id
+    showBanArea: [0, 3, 7], // 展示区域
+    endTime: '2026/12/20 21:59'
   }
   // 过了 endTime 自动停用 ban：不再计算 ban 且不展示 ban 开关，活动过期后无需改配置
   if (config.endTime && Date.now() >= new Date(config.endTime).getTime()) {
@@ -78,9 +88,9 @@ export const SLEEP_CALC_CONFIG = (() => {
   return config
 })()
 export const LAB_CONFIG = {
-  upIdsSmallIds: [27, 52, 54, 58, 79, 81, 133, 174, 175, 179, 198, 200, 213, 214, 252, 280, 302, 311, 312, 316, 360, 387, 390, 425, 438, 447, 557, 627, 701, 702, 714, 777, 778, 848, 921],
-  upIdsMidIds: [7045, 7046],
-  upIdsLargeIds: [],
+  upIdsSmallIds: [7006, 7007, 363, 364, 365, 459, 460, 471, 777, 974, 975],
+  upIdsMidIds: [9002, 9004, 9006],
+  upIdsLargeIds: [9009, 872, 873],
   noLastList: []
 }
 const fnGetMoonDays = (startTime, multiTimes) => {
@@ -146,15 +156,40 @@ export const ACT_LIST = [
   //   times: 1.5
   // }
   {
-    name: '強化發動！技能週vol.4',
-    namejp: '連発！スキルウィーク vol.4',
-    startTime: '2026/12/06 22:00:00',
-    endTime: '2026/12/14 03:59:59',
-    midUp: [7045, 7046],
-    smallUp: [27, 52, 54, 58, 79, 81, 133, 174, 175, 179, 198, 200, 213, 214, 252, 280, 302, 311, 312, 316, 360, 387, 390, 425, 438, 447, 557, 627, 701, 702, 714, 777, 778, 848, 921],
+    name: '佳節2026：夢之碎片倍增研究',
+    namejp: 'ホリデー2026：ダブルゆめのかけらリサーチ',
+    startTime: '2026/12/20 22:00:00',
+    endTime: '2026/12/28 03:59:59',
+    largeUp: [9009, 872, 873],
+    midUp: [9002, 9004, 9006],
+    smallUp: [7006, 7007, 363, 364, 365, 459, 460, 471, 777, 974, 975],
     actRandomNum: 0.3,  // 默认0.3 [0.3, 0.4]
     notArea: [],
+    isActRandom: true,
+    timelimitPokemons: {
+      'green': [9002, 7006, 7007, 9004, 9006, 364, 365, 9009, 459, 460, 975],
+      'greenex': [9002, 9004, 9006, 9009]
+    }
+  },
+  ...fnGetMoonDays('2026/12/23 04:00', 2),
+  {
+    name: '新年2027(第1週)',
+    namejp: 'ニューイヤー2027(1週目)',
+    startTime: '2026/12/28 04:00:00',
+    endTime: '2026/12/31 03:59:59',
+    actRandomNum: 0.3,  // 默认0.3 [0.3, 0.4]
+    notArea: [],
+    smallUp: [27, 28, 213, 387, 388, 389, 390, 391, 392, 393, 394, 395, 696, 697, 714, 715, 742, 743, 780],
+    isActRandom: true
+  },
+  {
+    name: '新年2027(第2週)',
+    namejp: 'ニューイヤー2027(2週目)',
+    startTime: '2027/01/04 04:00:00',
+    endTime: '2027/01/11 03:59:59',
+    actRandomNum: 0.3,  // 默认0.3 [0.3, 0.4]
+    notArea: [],
+    smallUp: [7045, 7046, 200, 387, 388, 389, 390, 391, 392, 393, 394, 395, 429, 546, 547, 590, 591, 701, 957, 958, 959],
     isActRandom: true
   }
-  // ...fnGetMoonDays('2026/11/23 04:00', 3)
 ]
