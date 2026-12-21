@@ -3691,18 +3691,28 @@ const pokedex = {
     id: 9009,
     // name: '利歐路（佳節）',
     friendship: 5,
-    sleepType: 2,
-    // skillType:
-    // pokeType:
+    sleepType: 3,
+    skillType: 39,
+    pokeType: 3,
     berryType: 18,
-    maxcarry: 18
-    // helpSpeed:
-    // foodPer:
-    // skillPer:
-    // food: {
-    //   type: [],
-    //   count: {}
-    // }
+    maxcarry: 18,
+    helpSpeed: 2900,
+    foodPer: 25.8,
+    skillPer: 4.5,
+    food: {
+      type: [20, 4, 3],
+      count: {
+        20: {
+          num: [1, 2, 4]
+        },
+        4: {
+          num: [0, 2, 3]
+        },
+        3: {
+          num: [0, 0, 4]
+        }
+      }
+    }
   },
   448: {
     id: 448,
@@ -4735,30 +4745,40 @@ const pokedex = {
     // name: '雪吞蟲',
     friendship: 5,
     sleepType: 1,
-    // skillType:
-    // pokeType:
+    skillType: 8,
+    pokeType: 3,
     berryType: 7,
-    maxcarry: 8
-    // helpSpeed:
-    // foodPer:
-    // skillPer:
-    // food: {
-    //   type: [],
-    //   count: {}
-    // }
+    maxcarry: 8,
+    helpSpeed: 5800,
+    foodPer: 15.4,
+    skillPer: 4.6,
+    food: {
+      type: [17, 20, 9],
+      count: {
+        17: {
+          num: [1, 2, 4]
+        },
+        20: {
+          num: [0, 3, 5]
+        },
+        9: {
+          num: [0, 0, 5]
+        }
+      }
+    }
   },
   873: {
     id: 873,
     // name: '雪絨蛾',
     friendship: 20,
     sleepType: 1,
-    // skillType:
-    // pokeType:
+    skillType: 8,
+    pokeType: 3,
     berryType: 7,
-    maxcarry: 21
-    // helpSpeed:
-    // foodPer:
-    // skillPer:
+    maxcarry: 21,
+    helpSpeed: 3100,
+    foodPer: 17.6,
+    skillPer: 5.1
   },
   906: {
     id: 906,
